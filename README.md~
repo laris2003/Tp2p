@@ -1,0 +1,52 @@
+# Ejercicio 1
+
+Considera el lenguaje TypeScript acotado al paradigma de programación estructurada y analízalo en términos de [los cuatro componentes de un paradigma](https://www.notion.so/Paradigmas-lenguajes-y-programas-f36d432c55274b93913dc289446f424d?pvs=21) mencionados por Kuhn.
+
+1.	Generalización simbólica: ¿Cuáles son las reglas escritas del lenguaje?
+En el paradigma estructurado, lo fundamental es que el programa se construya en bloques de código, cada uno con un inicio y un fin, evitando el desorden de la programación no estructurada (ejemplo: el uso de goto).
+En TypeScript estas generalizaciones se traducen en:
+Bloques delimitados por llaves { }: cada estructura de control, función o módulo tiene un inicio y un fin claros.
+Estructuras de control bien definidas:
+Condicionales (if, else if, else, switch).
+Iterativas (for, for…of, while, do…while).
+Declaración de variables:
+let y const respetan el alcance de bloque, evitando errores comunes de JavaScript con var.
+Se aplican reglas de tipado: let edad: number = 20;.
+Funciones como bloques reutilizables:
+Se definen con parámetros tipados y un tipo de retorno.
+Sistema de tipos estáticos:
+Tipos primitivos (number, string, boolean), complejos (array, tuple, enum), y personalizados (interface, type).
+El compilador comprueba que los valores coincidan con los tipos declarados.
+Módulos: permiten dividir el programa en archivos reutilizables (import / export).
+
+
+
+2. Creencias de los profesionales: ¿Qué características particulares del lenguaje se
+cree que sean "mejores" que en otros lenguajes?
+•	El tipado estático opcional es una gran ventaja:
+Permite detectar errores de tipo antes de ejecutar el programa.
+Ejemplo: si a una función que espera un number le paso un string, el compilador marca error.
+•	La inferencia de tipos ahorra esfuerzo:
+No siempre es necesario declarar el tipo, porque el compilador lo infiere.
+Ejemplo: let x = 5; automáticamente entiende que x es number.
+•	Es más seguro y mantenible que JavaScript:
+En proyectos grandes, ayuda a prevenir “bugs invisibles” de JavaScript dinámico.
+•	Mejora el trabajo en equipo:
+Los tipos actúan como documentación viva del código.
+Ejemplo: al ver la firma de una función (function calcularSalario(base: number, bonus: number): number), cualquier programador entiende cómo usarla.
+•	Compatibilidad total con JavaScript:
+Todo código JS es válido en TS, lo que permite una adopción progresiva.
+•	Favorece el diseño modular y estructurado:
+Funciones y módulos pequeños, reutilizables y fáciles de probar
+Dentro del paradigma estructurado, la comunidad de TypeScript valora:
+•	Claridad y legibilidad: el código debe ser fácil de leer y entender, evitando estructuras enredadas.
+•	Seguridad y robustez: evitar errores de tipos y fallas en tiempo de ejecución.
+•	Prevención antes que corrección: el compilador actúa como un primer filtro de errores.
+•	Mantenibilidad en proyectos grandes:
+•	Al estructurar en módulos y funciones, se facilita trabajar en equipo.
+•	Uniformidad y estandarización:
+•	Se promueve el uso de buenas prácticas de programación (ejemplo: declarar siempre tipos, modularizar, evitar variables globales).
+•	Escalabilidad: se valora que el lenguaje permita crecer un proyecto sin que el código se vuelva caótico.
+•	Interoperabilidad con el ecosistema JS: no perder acceso a librerías y frameworks de JavaScript (React, Angular, Node.js).
+TypeScript, cuando se lo analiza desde el paradigma de programación estructurada, se presenta como un lenguaje que recupera los principios clásicos de claridad, modularización y control del flujo, y los enriquece con un sistema de tipos que le da robustez y seguridad.
+La comunidad lo valora porque permite proyectos más grandes, mantenibles y escalables, y sus ejemplares típicos son aplicaciones modernas que requieren orden y confiabilidad.
