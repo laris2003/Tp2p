@@ -15,10 +15,10 @@ function menuprincipal() {
         console.log("╔════════════════════════════════╗");
         console.log("║         MENÚ PRINCIPAL       ║");
         console.log("╠════════════════════════════════╣");
-        console.log("║   Ver tarea                 ║");
-        console.log("║   Buscar tareas             ║");
-        console.log("║   Agregar tarea             ║");
-        console.log("║   Salir del programa        ║");
+        console.log("║  1- Ver tarea                 ║");
+        console.log("║  2-Buscar tareas             ║");
+        console.log("║  3- Agregar tarea             ║");
+        console.log("║  4-Salir del programa        ║");
         console.log("╚════════════════════════════════╝");
         op = parseInt(prompt("Ingrese una opción (1-4): "));
         switch (op) {

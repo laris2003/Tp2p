@@ -4,6 +4,7 @@ import { verttareas } from "./vertareas";
 import { buscartsarea } from "./buscartarea";
 import { creartarea } from "../Tarea/lista";
 import { agregarTarea } from "../Tarea/control";
+import { listatareas } from "../Tarea/lista";
 
 export function menuprincipal():void{
 let op: number = 0;
@@ -14,21 +15,29 @@ do{
 console.log("╔════════════════════════════════╗");
 console.log("║         MENÚ PRINCIPAL       ║");
 console.log("╠════════════════════════════════╣");
-console.log("║   Ver tarea                 ║");
-console.log("║   Buscar tareas             ║");
-console.log("║   Agregar tarea             ║");
-console.log("║   Salir del programa        ║");
+console.log("║ 1 Ver tarea                 ║");
+console.log("║ 2 Buscar tareas             ║");
+console.log("║ 3 Agregar tarea             ║");
+console.log("║ 4 Salir del programa        ║");
 console.log("╚════════════════════════════════╝");
 
 op = parseInt(prompt("Ingrese una opción (1-4): "));
 switch(op){
     case 1:
-        console.log("Ver tarea");
-        verttareas();
+        if(listatareas.length === 0){
+            console.log("No hay tareas. Primero agregue una tarea para poder verlas.");
+        } else {
+            console.log("Ver tarea");
+            verttareas();
+        }
         break;      
     case 2:
-        console.log("Buscar tarea");
-        buscartsarea();
+        if(listatareas.length === 0){
+            console.log("No hay tareas. Primero agregue una tarea para poder buscar.");
+        } else {
+            console.log("Buscar tarea");
+            buscartsarea();
+        }
         break;
     case 3:
         console.log("Agregar tarea");

@@ -1,4 +1,8 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
-const menuprincipal_1 = require("./Menu/menuprincipal");
-(0, menuprincipal_1.menuprincipal)();
+// Wrapper to ensure we run the compiled code in dist
+try {
+	require('./dist/index.js');
+} catch (err) {
+	console.error('No se pudo cargar dist/index.js. Asegúrate de compilar con `npm run build` o `npx tsc`.');
+	console.error(err);
+	process.exit(1);
+}

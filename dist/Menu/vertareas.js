@@ -17,11 +17,11 @@ function verttareas() {
         console.log("═══════════════════════════════");
         console.log("        MENÚ DE TAREAS       ");
         console.log("═══════════════════════════════");
-        console.log("  Ver todas las tareas");
-        console.log("  Pendientes");
-        console.log("  En curso");
-        console.log("  Terminadas");
-        console.log("  Volver al menú principal");
+        console.log(" 1- Ver todas las tareas");
+        console.log(" 2- Pendientes");
+        console.log(" 3- En curso");
+        console.log(" 4. Terminadas");
+        console.log(" 5- Volver al menú principal");
         console.log("═══════════════════════════════");
         op = parseInt(prompt("Ingrese una opción (1-5): ")); //transformo la entrada en numero
         switch (op) {

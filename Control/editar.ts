@@ -6,10 +6,10 @@ if(indice>=0 && indice<listatareas.length){
 console.log("═══════════════════════════════");
 console.log("        MENÚ DE EDICIÓN       ");
 console.log("═══════════════════════════════");
-console.log("    Editar Título");
-console.log("    Editar Descripción");
-console.log("    Editar Estado");
-console.log("    Editar Vencimiento");
+console.log("   1- Editar Título");
+console.log("   2- Editar Descripción");
+console.log("   3- Editar Estado");
+console.log("   4- Editar Vencimiento");
 console.log("═══════════════════════════════");
 
 let op:number=parseInt(prompt("Ingrese una opción (1-4): "));//transformo la entrada en numero
